@@ -1,0 +1,53 @@
+@import 'bootstrap';
+
+/* Custom styles */
+.sidebar-gradient {
+    background: linear-gradient(180deg, #1e3a8a 0%, #1e40af 100%);
+}
+
+.admin-header {
+    background: linear-gradient(90deg, #111827 0%, #1f2937 100%);
+}
+
+.user-header {
+    background: linear-gradient(90deg, #1e40af 0%, #3b82f6 100%);
+}
+
+.hero-gradient {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.stat-card {
+    transition: transform 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+}
+
+.hover-shadow:hover {
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Custom colors */
+.bg-purple {
+    background-color: #6f42c1 !important;
+}
+
+.text-purple {
+    color: #6f42c1 !important;
+}
+
+.border-purple {
+    border-color: #6f42c1 !important;
+}
+
+/* Nav pills active state */
+.nav-pills .nav-link.active {
+    background-color: #0d6efd !important;
+}
+
+/* Sidebar links */
+.nav-link.hover-bg-primary:hover {
+    background-color: rgba(13, 110, 253, 0.2) !important;
+}
